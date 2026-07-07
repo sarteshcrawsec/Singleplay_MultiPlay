@@ -1,0 +1,9 @@
+---
+- name: devops testing
+  hosts: gitclient-servera.lab.example.com
+  tasks:
+    - name: test user reate 
+      ansible.builtin.user:
+        name: testuser
+        state: present
+
